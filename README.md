@@ -8,6 +8,7 @@ I work on mobile puzzle games, with a focus on readable gameplay, reliable progr
 
 | Project | What to look at |
 | --- | --- |
+| [Bridgeworks — Bridge Construction Simulator case study](https://github.com/mobeenafzal570/bridgeworks-unity-case-study) | Contract selection design, progression previews, and Android landscape compatibility. |
 | [Slow Mo Smash – Knives Hit — Unity case study](https://github.com/mobeenafzal570/slow-mo-smash-unity-case-study) | Slow-motion aiming, directional projectile hits, boss encounters, and a 100-sector campaign. |
 | [Coloring Book & ASMR Drawing — Unity case study](https://github.com/mobeenafzal570/coloring-asmr-unity-case-study) | Responsive painting, saved artwork, timed challenges, and a losslessly optimized Android build. |
 | [WaterSort — Unity case study](https://github.com/mobeenafzal570/water-sort-unity-case-study) | C# code excerpts and engineering notes on bottle layout, special levels, undo, tutorials, and a 100-level journey map. |
